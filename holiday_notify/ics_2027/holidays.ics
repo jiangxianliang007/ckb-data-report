@@ -1,0 +1,1785 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CKBA//Public Holidays 2027 Updated 2026-12-01//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CKBA Global Public Holidays 2027 - updated
+BEGIN:VEVENT
+UID:11da21a4a3800e89f306dc@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[AU] New Year’s Day
+DESCRIPTION:Scope: Common named holiday\; state/territory and substitute da
+ y rules differ\nStatus: State-dependent application\nSource: https://www.fa
+ irwork.gov.au/employment-conditions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:320348ce60d8d4ac215f2b@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[CA] New Year’s Day
+DESCRIPTION:Scope: Federally regulated employers\; substitute day varies by
+  work schedule\; provincial rules differ\nStatus: Federal rule date\nSource
+ : https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards
+ /vacations-holidays.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bae5c9ffc482733e9fefb9@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+SUMMARY:[CN] New Year Holiday
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d3428c32fc694d5ec04a43@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[HK] New Year’s Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www.info.gov.hk/gia/general/202605/15/P2026051400300p.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bb20205d85507bfbd84aca@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[JP] New Year’s Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1d510fc347a61d84c4f2a0@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[MK] New Year’s Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Statutory 
+ fixed date\; annual 2027 decree not verified\nSource: https://www.mtsp.gov.
+ mk/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:557101477847610134eb787f@ckba-holidays
+DTSTAMP:20261126T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[MX] New Year’s Day
+DESCRIPTION:Scope: Mexico City - Mexico federal mandatory rest day\nStatus: Established by Federal Labour Law Article 74\nSource: https://www.profedet.gob.mx/micrositio/index.php/dias-de-descanso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aeffb48e4daad099989b487bb4@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[MY] New Year's Day
+DESCRIPTION:Scope: Most states\, excluding Johor\, Kedah\, Kelantan\, Perli
+ s\, Terengganu\nStatus: Verified 2027 published calendar\nSource: https://
+ www.mef.org.my/PublicHoliday.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:21245d2cc5957e78e703ac@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[PH] New Year’s Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://pco.gov.ph/news_releases/pbbm-declares-2027-regular-and-spe
+ cial-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e862f255664e3ac639e6ec@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[UK] New Year’s Day
+DESCRIPTION:Scope: England and Wales only\; Scotland and Northern Ireland d
+ iffer\nStatus: Official\nSource: https://www.gov.uk/bank-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:29d14b314477f43452b3ff@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[US] New Year’s Day
+DESCRIPTION:Scope: Federal employees\; state/private employers may vary\nSt
+ atus: Official\nSource: https://www.opm.gov/policy-data-oversight/pay-leave
+ /federal-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:24e36a4b3c59d9a159f71e@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:[MK] Orthodox Christmas
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Statutory 
+ fixed date\; annual 2027 decree not verified\nSource: https://www.mtsp.gov.
+ mk/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:305b3dc140be8b825b0848@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:[JP] Coming of Age Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e88f2825d033a9d997da56@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:[US] Martin Luther King Jr. Day
+DESCRIPTION:Scope: Federal employees\; state/private employers may vary\nSt
+ atus: Official\nSource: https://www.opm.gov/policy-data-oversight/pay-leave
+ /federal-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7a7e6bf19ce4c6f6765043f464@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:[MY] Thaipusam (Regional)
+DESCRIPTION:Scope: Johor\, Negeri Sembilan\, Penang\, Perak\, Selangor\, Ku
+ ala Lumpur\, Putrajaya\nStatus: Regional only\; check local substitute day
+ s\nSource: https://www.mef.org.my/PublicHoliday.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4ca50ec2dacff9746726df@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:[AU] Australia Day
+DESCRIPTION:Scope: Common named holiday\; state/territory and substitute da
+ y rules differ\nStatus: State-dependent application\nSource: https://www.fa
+ irwork.gov.au/employment-conditions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe7de68f36178f8f6bef5b@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:[CN] Make-up Working Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official w
+ orking day - NOT holiday\nSource: https://chinajob.mohrss.gov.cn/h5/c/2026-
+ 11-09/635850.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d4e82ea31238d5a268f96193@ckba-holidays
+DTSTAMP:20261126T060000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[MX] Constitution Day (Observed)
+DESCRIPTION:Scope: Mexico City - Mexico federal mandatory rest day\nStatus: Established by Federal Labour Law Article 74\nSource: https://www.profedet.gob.mx/micrositio/index.php/dias-de-descanso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2cd2b70a7955f607ecb587560f@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[MY] Federal Territory Day (Regional)
+DESCRIPTION:Scope: Kuala Lumpur\, Putrajaya\, Labuan\nStatus: Regional only
+ \; check local substitute days\nSource: https://www.mef.org.my/PublicHolid
+ ay.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d0789e7bd2e64ffce15d76@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270214
+SUMMARY:[CN] Spring Festival Holiday
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e33e53f17ffeec238d2ee1@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:[HK] Lunar New Year’s Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www.info.gov.hk/gia/general/202605/15/P2026051400300p.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7c605e80035a02fe595605@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:[MY] Chinese New Year
+DESCRIPTION:Scope: Applicable states vary\; replacement dates and state-onl
+ y holidays excluded\nStatus: Needs state validation\nSource: https://www.ka
+ binet.gov.my/hari-kelepasan-am/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af0e019414189adbc6748e@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:[PH] Chinese New Year (Special Non-Working)
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://pco.gov.ph/news_releases/pbbm-declares-2027-regular-and-spe
+ cial-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:96e2a05d0fd54c3648cde6@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:[MY] Chinese New Year (Second Day)
+DESCRIPTION:Scope: Applicable states vary\; replacement dates and state-onl
+ y holidays excluded\nStatus: Needs state validation\nSource: https://www.ka
+ binet.gov.my/hari-kelepasan-am/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:38e1da8f3ee52f8825fdf88107@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:[AU] Royal Hobart Regatta (Regional)
+DESCRIPTION:Scope: Parts of Tasmania only\nStatus: State/territory-specific
+ \; follow local law and substitutes\nSource: https://www.fairwork.gov.au/e
+ mployment-conditions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:71031e305d4bf83b44c9f7@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:[HK] Third Day of Lunar New Year
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www.info.gov.hk/gia/general/202605/15/P2026051400300p.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c5c93e35c334997c652cf4@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:[HK] Fourth Day of Lunar New Year (Substitute)
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www.info.gov.hk/gia/general/202605/15/P2026051400300p.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3083379a12b53e893c1827@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:[JP] National Foundation Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7dc629f7a54e474f9e1901@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:[CN] Make-up Working Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official w
+ orking day - NOT holiday\nSource: https://chinajob.mohrss.gov.cn/h5/c/2026-
+ 11-09/635850.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1d5cf440e1f4d9fa91a9a7@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:[US] Washington’s Birthday
+DESCRIPTION:Scope: Federal employees\; state/private employers may vary\nSt
+ atus: Official\nSource: https://www.opm.gov/policy-data-oversight/pay-leave
+ /federal-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7454409d28192012957a04@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:[JP] Emperor’s Birthday
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:58854e6e8797c17f58aa46648b@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:[MY] Nuzul Al-Quran (Regional)
+DESCRIPTION:Scope: Kelantan\, Pahang\, Penang\, Perak\, Perlis\, Selangor\,
+  Terengganu\, Kuala Lumpur\, Labuan\, Putrajaya\nStatus: Regional only\; c
+ heck local substitute days\nSource: https://www.mef.org.my/PublicHoliday.a
+ spx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:55cbc1665eab9588a040e19fb5@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:[AU] Labour Day (Regional)
+DESCRIPTION:Scope: Western Australia\nStatus: State/territory-specific\; fo
+ llow local law and substitutes\nSource: https://www.fairwork.gov.au/employ
+ ment-conditions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5d27a82d53dcccfb689ef9b289@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:[AU] Adelaide Cup Day (Regional)
+DESCRIPTION:Scope: South Australia\nStatus: State/territory-specific\; foll
+ ow local law and substitutes\nSource: https://www.fairwork.gov.au/employme
+ nt-conditions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c9b94c52b83bba1e2bcd058ac6@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:[AU] Canberra Day (Regional)
+DESCRIPTION:Scope: Australian Capital Territory\nStatus: State/territory-sp
+ ecific\; follow local law and substitutes\nSource: https://www.fairwork.go
+ v.au/employment-conditions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2c0673d976be6defb65fb09fd9@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:[AU] Eight Hours Day (Regional)
+DESCRIPTION:Scope: Tasmania\nStatus: State/territory-specific\; follow loca
+ l law and substitutes\nSource: https://www.fairwork.gov.au/employment-cond
+ itions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d12f71bb324b1859d60f23a72f@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:[AU] Labour Day (Regional)
+DESCRIPTION:Scope: Victoria\nStatus: State/territory-specific\; follow loca
+ l law and substitutes\nSource: https://www.fairwork.gov.au/employment-cond
+ itions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:241cee4888f67d36ead61db9ca@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:[MK] Eid al-Fitr (First Day)
+DESCRIPTION:Scope: All citizens\nStatus: Published\; lunar holiday date may
+  be adjusted\nSource: https://koha.mk/en/publikohet-kalendari-i-festave-dh
+ e-diteve-jo-pune-per-vitin-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbaf21599d5654741e959e96d1@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:[MY] Hari Raya Aidilfitri
+DESCRIPTION:Scope: Federal public holiday (state and substitute rules vary)
+ \nStatus: Published date\; religious dates subject to official revision\nS
+ ource: https://www.mef.org.my/PublicHoliday.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:663d3aa910742da4ef87fc9380@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:[MY] Hari Raya Aidilfitri (Second Day)
+DESCRIPTION:Scope: Federal public holiday (state and substitute rules vary)
+ \nStatus: Published date\; religious dates subject to official revision\nS
+ ource: https://www.mef.org.my/PublicHoliday.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0b0b99d138f77ce0aa2d0399@ckba-holidays
+DTSTAMP:20261126T060000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:[MX] Benito Juárez’s Birthday (Observed)
+DESCRIPTION:Scope: Mexico City - Mexico federal mandatory rest day\nStatus: Established by Federal Labour Law Article 74\nSource: https://www.profedet.gob.mx/micrositio/index.php/dias-de-descanso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d39081ac27511a28f0e5d5@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:[JP] Vernal Equinox Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a421f46921fc7b718ff2fb@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:[JP] Substitute Holiday (Vernal Equinox)
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:450c68d3c5713408b0b2b3@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:[PH] Maundy Thursday
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://pco.gov.ph/news_releases/pbbm-declares-2027-regular-and-spe
+ cial-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4dd666d64f0cc10af2043a@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:[AU] Good Friday
+DESCRIPTION:Scope: Common named holiday\; state/territory and substitute da
+ y rules differ\nStatus: State-dependent application\nSource: https://www.fa
+ irwork.gov.au/employment-conditions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6e9d70fcd9865c019fd359@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:[CA] Good Friday
+DESCRIPTION:Scope: Federally regulated employers\; substitute day varies by
+  work schedule\; provincial rules differ\nStatus: Federal rule date\nSource
+ : https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards
+ /vacations-holidays.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:73915b4381891e9a7038c9@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:[HK] Good Friday
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www.info.gov.hk/gia/general/202605/15/P2026051400300p.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e73622c51dc53898cdddf0@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:[PH] Good Friday
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://pco.gov.ph/news_releases/pbbm-declares-2027-regular-and-spe
+ cial-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:78e5800e186d7134a64604@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:[UK] Good Friday
+DESCRIPTION:Scope: England and Wales only\; Scotland and Northern Ireland d
+ iffer\nStatus: Official\nSource: https://www.gov.uk/bank-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0d6b3a8af5a7eeef5cc2eecbf6@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:[AU] Easter Saturday (Regional)
+DESCRIPTION:Scope: ACT\, NSW\, Northern Territory\, Queensland\, South Aust
+ ralia\, Victoria\nStatus: State/territory-specific\; follow local law and 
+ substitutes\nSource: https://www.fairwork.gov.au/employment-conditions/pub
+ lic-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e7550874d065ade8e263eb@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:[HK] Day Following Good Friday
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www.info.gov.hk/gia/general/202605/15/P2026051400300p.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e52c0a388b913a031bb92f@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:[PH] Black Saturday (Special Non-Working)
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://pco.gov.ph/news_releases/pbbm-declares-2027-regular-and-spe
+ cial-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:58963ce14608a7c83bfd6671da@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:[AU] Easter Sunday (Regional)
+DESCRIPTION:Scope: ACT\, NSW\, Northern Territory\, Queensland\, South Aust
+ ralia\, Victoria\, Western Australia\nStatus: State/territory-specific\; f
+ ollow local law and substitutes\nSource: https://www.fairwork.gov.au/emplo
+ yment-conditions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3af9f697ee04b133d436b4@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:[AU] Easter Monday
+DESCRIPTION:Scope: Common named holiday\; state/territory and substitute da
+ y rules differ\nStatus: State-dependent application\nSource: https://www.fa
+ irwork.gov.au/employment-conditions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:77252a58f67f91424c3c16@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:[HK] Easter Monday
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www.info.gov.hk/gia/general/202605/15/P2026051400300p.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c5c0fc6cd17e9ce5958630@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:[UK] Easter Monday
+DESCRIPTION:Scope: England and Wales only\; Scotland and Northern Ireland d
+ iffer\nStatus: Official\nSource: https://www.gov.uk/bank-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:892e6b6c4a33fcd4a44972d991@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:[AU] Easter Tuesday (Regional)
+DESCRIPTION:Scope: Tasmanian public service generally\nStatus: State/territ
+ ory-specific\; follow local law and substitutes\nSource: https://www.fairw
+ ork.gov.au/employment-conditions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cf0a2942025fdabf173d76@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270406
+SUMMARY:[CN] Qingming Festival Holiday
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:892a9c3a4b5fb4cc954f34@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:[HK] Ching Ming Festival
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www.info.gov.hk/gia/general/202605/15/P2026051400300p.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:69058796a5019b4a4fcd16@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:[PH] Araw ng Kagitingan
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://pco.gov.ph/news_releases/pbbm-declares-2027-regular-and-spe
+ cial-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4cc90a566daa7d0114cd0f@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:[AU] Anzac Day
+DESCRIPTION:Scope: Common named holiday\; state/territory and substitute da
+ y rules differ\nStatus: State-dependent application\nSource: https://www.fa
+ irwork.gov.au/employment-conditions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5886f0e9ce1134a0bb6b4bb28a@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:[AU] Anzac Day (Observed / Additional) (Regional)
+DESCRIPTION:Scope: ACT\, NSW\, Northern Territory\, Queensland\, Western Au
+ stralia\nStatus: State/territory-specific\; follow local law and substitut
+ es\nSource: https://www.fairwork.gov.au/employment-conditions/public-holid
+ ays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7d10aa20603db2bd8b9f50@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:[JP] Showa Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e13f94a6e58a991cedfa6f@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270506
+SUMMARY:[CN] Labour Day Holiday
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a2dd6e0f80bb99948aefd6@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:[HK] Labour Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www.info.gov.hk/gia/general/202605/15/P2026051400300p.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dbde9781a0702c6f1d394c@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:[MK] Labour Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Statutory 
+ fixed date\; annual 2027 decree not verified\nSource: https://www.mtsp.gov.
+ mk/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4bcc6a9914c66591f45de414@ckba-holidays
+DTSTAMP:20261126T060000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:[MX] Labour Day
+DESCRIPTION:Scope: Mexico City - Mexico federal mandatory rest day\nStatus: Established by Federal Labour Law Article 74\nSource: https://www.profedet.gob.mx/micrositio/index.php/dias-de-descanso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:40b4846b9ee70dd50a2be5@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:[MY] Labour Day
+DESCRIPTION:Scope: Applicable states vary\; replacement dates and state-onl
+ y holidays excluded\nStatus: Needs state validation\nSource: https://www.ka
+ binet.gov.my/hari-kelepasan-am/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cfd0f0a320b0a542dc2448@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:[PH] Labour Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://pco.gov.ph/news_releases/pbbm-declares-2027-regular-and-spe
+ cial-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:03885cc636146a610ee9165440@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:[AU] Labour Day / May Day (Regional)
+DESCRIPTION:Scope: Northern Territory\, Queensland\nStatus: State/territory
+ -specific\; follow local law and substitutes\nSource: https://www.fairwork
+ .gov.au/employment-conditions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2c8ef6192d3420257098ca@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:[JP] Constitution Memorial Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8142490e42970f34678ae55425@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:[MK] Orthodox Easter Monday
+DESCRIPTION:Scope: All citizens\nStatus: Verified 2027 published calendar\n
+ Source: https://koha.mk/en/publikohet-kalendari-i-festave-dhe-diteve-jo-pu
+ ne-per-vitin-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8abd96f8e5f88b18e5576e@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:[UK] Early May Bank Holiday
+DESCRIPTION:Scope: England and Wales only\; Scotland and Northern Ireland d
+ iffer\nStatus: Official\nSource: https://www.gov.uk/bank-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e81dac99cdc1386453cf80@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:[JP] Greenery Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:692608fd16f1aa8d67050e@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:[JP] Children’s Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:27b305cdc3707c039542ee@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:[CN] Make-up Working Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official w
+ orking day - NOT holiday\nSource: https://chinajob.mohrss.gov.cn/h5/c/2026-
+ 11-09/635850.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:305c8c69de7be466ef8b20@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:[HK] Buddha’s Birthday
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www.info.gov.hk/gia/general/202605/15/P2026051400300p.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bd80c3184458f2f35346e7f0cd@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:[MY] Hari Raya Haji
+DESCRIPTION:Scope: Federal public holiday (state and substitute rules vary)
+ \nStatus: Published date\; religious dates subject to official revision\nS
+ ource: https://www.mef.org.my/PublicHoliday.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cd66b3f3c60c4b02ab9259@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:[MY] Wesak Day
+DESCRIPTION:Scope: Applicable states vary\; replacement dates and state-onl
+ y holidays excluded\nStatus: Needs state validation\nSource: https://www.ka
+ binet.gov.my/hari-kelepasan-am/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f916453a17a7803d77c80b@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:[CA] Victoria Day
+DESCRIPTION:Scope: Federally regulated employers\; substitute day varies by
+  work schedule\; provincial rules differ\nStatus: Federal rule date\nSource
+ : https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards
+ /vacations-holidays.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0d3871b719567dfc345695@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:[MK] Saints Cyril and Methodius Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Statutory 
+ fixed date\; annual 2027 decree not verified\nSource: https://www.mtsp.gov.
+ mk/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:effc597b701f4a079f1a416038@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:[MY] Harvest Festival (Regional)
+DESCRIPTION:Scope: Sabah\, Labuan\nStatus: Regional only\; check local subs
+ titute days\nSource: https://www.mef.org.my/PublicHoliday.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ee36a03013a3a7c388f55ba8f9@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:[AU] Reconciliation Day (Regional)
+DESCRIPTION:Scope: ACT\nStatus: State/territory-specific\; follow local law
+  and substitutes\nSource: https://www.fairwork.gov.au/employment-condition
+ s/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e7b489a1fa7baf015481e3232b@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:[MY] Harvest Festival (Second Day) (Regional)
+DESCRIPTION:Scope: Sabah\, Labuan\nStatus: Regional only\; check local subs
+ titute days\nSource: https://www.mef.org.my/PublicHoliday.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9a23aa2a99d3fd1cc5f606@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:[UK] Spring Bank Holiday
+DESCRIPTION:Scope: England and Wales only\; Scotland and Northern Ireland d
+ iffer\nStatus: Official\nSource: https://www.gov.uk/bank-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a359feba8fd5320e8f671e@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:[US] Memorial Day
+DESCRIPTION:Scope: Federal employees\; state/private employers may vary\nSt
+ atus: Official\nSource: https://www.opm.gov/policy-data-oversight/pay-leave
+ /federal-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b4f62a15754dbed7f253706688@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:[MY] Gawai Dayak (Regional)
+DESCRIPTION:Scope: Sarawak\nStatus: Regional only\; check local substitute 
+ days\nSource: https://www.mef.org.my/PublicHoliday.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dc5322eecdf72e7212f591fc24@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:[MY] Gawai Dayak (Second Day) (Regional)
+DESCRIPTION:Scope: Sarawak\nStatus: Regional only\; check local substitute 
+ days\nSource: https://www.mef.org.my/PublicHoliday.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ae7e9ea4b37f2833d1dac6bb09@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:[MY] Awal Muharram
+DESCRIPTION:Scope: Federal public holiday (state and substitute rules vary)
+ \nStatus: Published date\; religious dates subject to official revision\nS
+ ource: https://www.mef.org.my/PublicHoliday.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7a1c458bcf6855827c1f139a83@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:[AU] Western Australia Day (Regional)
+DESCRIPTION:Scope: Western Australia\nStatus: State/territory-specific\; fo
+ llow local law and substitutes\nSource: https://www.fairwork.gov.au/employ
+ ment-conditions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:393b2c5a564017c8194d8ec0ed@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:[MY] King's Birthday
+DESCRIPTION:Scope: Federal public holiday (state and substitute rules vary)
+ \nStatus: Verified 2027 published calendar\nSource: https://www.mef.org.my
+ /PublicHoliday.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:55e7bda98c897566370949@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:[CN] Dragon Boat Festival
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3ca147a5cfb878908098bf@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:[HK] Tuen Ng Festival
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www.info.gov.hk/gia/general/202605/15/P2026051400300p.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f772194fb70cc0a00d7c52@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:[PH] Independence Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://pco.gov.ph/news_releases/pbbm-declares-2027-regular-and-spe
+ cial-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e8d6c6635c3d3098dc7c81e125@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:[AU] King’s Birthday (Regional)
+DESCRIPTION:Scope: ACT\, NSW\, Northern Territory\, South Australia\, Tasma
+ nia\, Victoria\nStatus: State/territory-specific\; follow local law and su
+ bstitutes\nSource: https://www.fairwork.gov.au/employment-conditions/publi
+ c-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:227de526275fd07e8b22e2@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:[US] Juneteenth (Observed)
+DESCRIPTION:Scope: Federal employees\; state/private employers may vary\nSt
+ atus: Official\nSource: https://www.opm.gov/policy-data-oversight/pay-leave
+ /federal-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6716fe5679f23dede62d5d@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:[CA] Canada Day
+DESCRIPTION:Scope: Federally regulated employers\; substitute day varies by
+  work schedule\; provincial rules differ\nStatus: Federal rule date\nSource
+ : https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards
+ /vacations-holidays.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:19904593997f012f3b6cbf@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:[HK] Hong Kong SAR Establishment Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www.info.gov.hk/gia/general/202605/15/P2026051400300p.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1257fe71c2d8dc09382e3@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:[US] Independence Day (Observed)
+DESCRIPTION:Scope: Federal employees\; state/private employers may vary\nSt
+ atus: Official\nSource: https://www.opm.gov/policy-data-oversight/pay-leave
+ /federal-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:211981ec0acab18333c9f2@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:[JP] Marine Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:09cf0339ce8c5535e761cfadf3@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:[MY] Sarawak Day (Regional)
+DESCRIPTION:Scope: Sarawak\nStatus: Regional only\; check local substitute 
+ days\nSource: https://www.mef.org.my/PublicHoliday.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b7d11a396aaec01dcd2f62@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:[CH] Swiss National Day
+DESCRIPTION:Scope: National\; canton-specific holidays excluded\nStatus: Fe
+ deral nationwide\nSource: https://www.ch.ch/en/work/working-hours/public-ho
+ lidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7f80d1362a3a5b96ef8f8eff75@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:[AU] Picnic Day (Regional)
+DESCRIPTION:Scope: Northern Territory\nStatus: State/territory-specific\; f
+ ollow local law and substitutes\nSource: https://www.fairwork.gov.au/emplo
+ yment-conditions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:da05b8d180a781acbb8d12@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:[MK] Republic Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Statutory 
+ fixed date\; annual 2027 decree not verified\nSource: https://www.mtsp.gov.
+ mk/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5ba041b9ec19563f4fa8ca465e@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:[AU] Royal Queensland Show (Regional)
+DESCRIPTION:Scope: Brisbane area only\nStatus: State/territory-specific\; f
+ ollow local law and substitutes\nSource: https://www.fairwork.gov.au/emplo
+ yment-conditions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02d67701cbc4e0df5c3bd4@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:[JP] Mountain Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e30b2b558ce1874146b6e59321@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:[MY] Prophet Muhammad's Birthday
+DESCRIPTION:Scope: Federal public holiday (state and substitute rules vary)
+ \nStatus: Published date\; religious dates subject to official revision\nS
+ ource: https://www.mef.org.my/PublicHoliday.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12fa409161965772b24e2f@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:[PH] Ninoy Aquino Day (Special Non-Working)
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://pco.gov.ph/news_releases/pbbm-declares-2027-regular-and-spe
+ cial-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a9a2b0855854371f75dfb@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:[PH] National Heroes Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://pco.gov.ph/news_releases/pbbm-declares-2027-regular-and-spe
+ cial-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bda1e82b083c92166aded8@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:[UK] Summer Bank Holiday
+DESCRIPTION:Scope: England and Wales only\; Scotland and Northern Ireland d
+ iffer\nStatus: Official\nSource: https://www.gov.uk/bank-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7cd24712c3ebc16f6fb261@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:[MY] National Day
+DESCRIPTION:Scope: Applicable states vary\; replacement dates and state-onl
+ y holidays excluded\nStatus: Needs state validation\nSource: https://www.ka
+ binet.gov.my/hari-kelepasan-am/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:de1bd919c295cb52dc3e89@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:[CA] Labour Day
+DESCRIPTION:Scope: Federally regulated employers\; substitute day varies by
+  work schedule\; provincial rules differ\nStatus: Federal rule date\nSource
+ : https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards
+ /vacations-holidays.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04674fb10a2a131e70d3d6@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:[US] Labor Day
+DESCRIPTION:Scope: Federal employees\; state/private employers may vary\nSt
+ atus: Official\nSource: https://www.opm.gov/policy-data-oversight/pay-leave
+ /federal-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3eff7104ff38cb31835ecf@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:[MK] Independence Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Statutory 
+ fixed date\; annual 2027 decree not verified\nSource: https://www.mtsp.gov.
+ mk/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dde9d45506e9e9e9499cc6@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:[CN] Mid-Autumn Festival
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4489feae2ce2efebaf9228@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:[HK] Day Following Mid-Autumn Festival
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www.info.gov.hk/gia/general/202605/15/P2026051400300p.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ed631d1099306a0c9b7c1d04@ckba-holidays
+DTSTAMP:20261126T060000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:[MX] Independence Day
+DESCRIPTION:Scope: Mexico City - Mexico federal mandatory rest day\nStatus: Established by Federal Labour Law Article 74\nSource: https://www.profedet.gob.mx/micrositio/index.php/dias-de-descanso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9ac9beabd81a6791c7fadd@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:[MY] Malaysia Day
+DESCRIPTION:Scope: Applicable states vary\; replacement dates and state-onl
+ y holidays excluded\nStatus: Needs state validation\nSource: https://www.ka
+ binet.gov.my/hari-kelepasan-am/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:737010d273b13e9592a4f7@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:[JP] Respect for the Aged Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1c966b0e793c1ae7f7dd1e@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:[JP] Autumnal Equinox Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:44df248f999ccde374da89@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:[CN] Make-up Working Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official w
+ orking day - NOT holiday\nSource: https://chinajob.mohrss.gov.cn/h5/c/2026-
+ 11-09/635850.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:66c1dedd25aff234c0410ac89b@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:[AU] King’s Birthday (Regional)
+DESCRIPTION:Scope: Western Australia\; some WA regional exceptions\nStatus:
+  State/territory-specific\; follow local law and substitutes\nSource: http
+ s://www.fairwork.gov.au/employment-conditions/public-holidays/2027-public-
+ holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e97c3aea347d80cbef4984@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:[CA] National Day for Truth and Reconciliation
+DESCRIPTION:Scope: Federally regulated employers\; substitute day varies by
+  work schedule\; provincial rules differ\nStatus: Federal rule date\nSource
+ : https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards
+ /vacations-holidays.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4353fbc7dcd528ffdc804a@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271008
+SUMMARY:[CN] National Day Holiday
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5bfdd273b522fdecc30c7d@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:[HK] National Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www.info.gov.hk/gia/general/202605/15/P2026051400300p.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:58b6ee600295ca981928f9187e@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:[AU] King’s Birthday (Regional)
+DESCRIPTION:Scope: Queensland\nStatus: State/territory-specific\; follow lo
+ cal law and substitutes\nSource: https://www.fairwork.gov.au/employment-co
+ nditions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a62a9ff077b07feb379cc2e28@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:[AU] Labour Day (Regional)
+DESCRIPTION:Scope: ACT\, NSW\, South Australia\nStatus: State/territory-spe
+ cific\; follow local law and substitutes\nSource: https://www.fairwork.gov
+ .au/employment-conditions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9f38730f20730212ec82e2@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:[HK] Chung Yeung Festival
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www.info.gov.hk/gia/general/202605/15/P2026051400300p.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5df619997853f7c86be17d@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:[CN] Make-up Working Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official w
+ orking day - NOT holiday\nSource: https://chinajob.mohrss.gov.cn/h5/c/2026-
+ 11-09/635850.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c2c5db710bb1b40a67a9ed@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:[CA] Thanksgiving Day
+DESCRIPTION:Scope: Federally regulated employers\; substitute day varies by
+  work schedule\; provincial rules differ\nStatus: Federal rule date\nSource
+ : https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards
+ /vacations-holidays.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:22bee271cdcca73d7e1953@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:[JP] Sports Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cea9b268eeef834582ece9@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:[MK] Day of the People’s Uprising
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Statutory 
+ fixed date\; annual 2027 decree not verified\nSource: https://www.mtsp.gov.
+ mk/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:014a06f94363c73974ccac@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:[US] Columbus Day
+DESCRIPTION:Scope: Federal employees\; state/private employers may vary\nSt
+ atus: Official\nSource: https://www.opm.gov/policy-data-oversight/pay-leave
+ /federal-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:475dd4d0272e254fae0fcce10d@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:[AU] Royal Hobart Show (Regional)
+DESCRIPTION:Scope: Hobart and some parts of Tasmania\nStatus: State/territo
+ ry-specific\; follow local law and substitutes\nSource: https://www.fairwo
+ rk.gov.au/employment-conditions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afdf2806d358d1617d686f@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:[MK] Macedonian Revolutionary Struggle Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Statutory 
+ fixed date\; annual 2027 decree not verified\nSource: https://www.mtsp.gov.
+ mk/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5ad547493645214254948da2b3@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:[MY] Deepavali
+DESCRIPTION:Scope: Most states except Sarawak\nStatus: Published date\; rel
+ igious dates subject to official revision\nSource: https://www.mef.org.my/
+ PublicHoliday.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:65ad4819845113434f9e5dda2e@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:[AU] Recreation Day (Regional)
+DESCRIPTION:Scope: Parts of Tasmania not observing Royal Hobart Regatta\nSt
+ atus: State/territory-specific\; follow local law and substitutes\nSource:
+  https://www.fairwork.gov.au/employment-conditions/public-holidays/2027-pu
+ blic-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:454467b8ccf13764fee74a@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:[PH] All Saints’ Day (Special Non-Working)
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://pco.gov.ph/news_releases/pbbm-declares-2027-regular-and-spe
+ cial-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bdf9db0200d60dd9899c4abba7@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:[AU] Melbourne Cup (Regional)
+DESCRIPTION:Scope: Victoria\; regional exceptions\nStatus: State/territory-
+ specific\; follow local law and substitutes\nSource: https://www.fairwork.
+ gov.au/employment-conditions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9ba6d5b22fdbff0e2fdce1@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:[PH] All Souls’ Day (Special Non-Working)
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://pco.gov.ph/news_releases/pbbm-declares-2027-regular-and-spe
+ cial-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c28169a52b69b993044c8e@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:[JP] Culture Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:332d296efa801863ef85a0@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:[CA] Remembrance Day
+DESCRIPTION:Scope: Federally regulated employers\; substitute day varies by
+  work schedule\; provincial rules differ\nStatus: Federal rule date\nSource
+ : https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards
+ /vacations-holidays.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2f2b619b35955da3b0cd9@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:[US] Veterans Day
+DESCRIPTION:Scope: Federal employees\; state/private employers may vary\nSt
+ atus: Official\nSource: https://www.opm.gov/policy-data-oversight/pay-leave
+ /federal-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:130fa808e1a1a7229c9f092a@ckba-holidays
+DTSTAMP:20261126T060000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:[MX] Revolution Day (Observed)
+DESCRIPTION:Scope: Mexico City - Mexico federal mandatory rest day\nStatus: Established by Federal Labour Law Article 74\nSource: https://www.profedet.gob.mx/micrositio/index.php/dias-de-descanso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:11c1e1e6f5b00bda15495e@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:[JP] Labour Thanksgiving Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a07261f980b057be3a10f@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:[US] Thanksgiving Day
+DESCRIPTION:Scope: Federal employees\; state/private employers may vary\nSt
+ atus: Official\nSource: https://www.opm.gov/policy-data-oversight/pay-leave
+ /federal-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f4984f253f668df8b23cb7@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:[PH] Bonifacio Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://pco.gov.ph/news_releases/pbbm-declares-2027-regular-and-spe
+ cial-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e7204fec0f2b8c86fea131@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:[MK] Saint Clement of Ohrid Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Statutory 
+ fixed date\; annual 2027 decree not verified\nSource: https://www.mtsp.gov.
+ mk/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9f5f42223846f671b59104@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:[PH] Immaculate Conception (Special Non-Working)
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://pco.gov.ph/news_releases/pbbm-declares-2027-regular-and-spe
+ cial-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3521a16b107cea726065cc@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:[PH] Christmas Eve (Special Non-Working)
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://pco.gov.ph/news_releases/pbbm-declares-2027-regular-and-spe
+ cial-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:15e03da682e555aed94c53@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:[US] Christmas Day (Observed)
+DESCRIPTION:Scope: Federal employees\; state/private employers may vary\nSt
+ atus: Official\nSource: https://www.opm.gov/policy-data-oversight/pay-leave
+ /federal-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:31ee77ebdf916188b20cff@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:[AU] Christmas Day
+DESCRIPTION:Scope: Common named holiday\; state/territory and substitute da
+ y rules differ\nStatus: State-dependent application\nSource: https://www.fa
+ irwork.gov.au/employment-conditions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:200c7e9c7bfe9e9a9d7174@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:[CA] Christmas Day
+DESCRIPTION:Scope: Federally regulated employers\; substitute day varies by
+  work schedule\; provincial rules differ\nStatus: Federal rule date\nSource
+ : https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards
+ /vacations-holidays.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8ed202484b636403449bf9@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:[HK] Christmas Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www.info.gov.hk/gia/general/202605/15/P2026051400300p.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:41c442f314966d3db38fc5d5@ckba-holidays
+DTSTAMP:20261126T060000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:[MX] Christmas Day
+DESCRIPTION:Scope: Mexico City - Mexico federal mandatory rest day\nStatus: Established by Federal Labour Law Article 74\nSource: https://www.profedet.gob.mx/micrositio/index.php/dias-de-descanso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:35919563181b4374c075b9@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:[MY] Christmas Day
+DESCRIPTION:Scope: Applicable states vary\; replacement dates and state-onl
+ y holidays excluded\nStatus: Needs state validation\nSource: https://www.ka
+ binet.gov.my/hari-kelepasan-am/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:de89509e1f968c11180e3a@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:[PH] Christmas Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://pco.gov.ph/news_releases/pbbm-declares-2027-regular-and-spe
+ cial-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:57c31bb2cf4f2b711f3d46@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:[AU] Boxing Day
+DESCRIPTION:Scope: Common named holiday\; state/territory and substitute da
+ y rules differ\nStatus: State-dependent application\nSource: https://www.fa
+ irwork.gov.au/employment-conditions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1f78728db79cce489eb057@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:[CA] Boxing Day
+DESCRIPTION:Scope: Federally regulated employers\; substitute day varies by
+  work schedule\; provincial rules differ\nStatus: Federal rule date\nSource
+ : https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards
+ /vacations-holidays.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bd5c713d9fd183cf1e3823ab81@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:[AU] Christmas Day (Additional Public Holiday) (Regional)
+DESCRIPTION:Scope: ACT\, NSW\, Northern Territory\, Queensland\, South Aust
+ ralia\, Tasmania\, Victoria\, Western Australia\nStatus: State/territory-s
+ pecific\; follow local law and substitutes\nSource: https://www.fairwork.g
+ ov.au/employment-conditions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2cef2c5ba9207277c04fcb@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:[HK] First Weekday After Christmas Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://www.info.gov.hk/gia/general/202605/15/P2026051400300p.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ea6dd83b17b7a0ef258150@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:[UK] Christmas Day (Substitute)
+DESCRIPTION:Scope: England and Wales only\; Scotland and Northern Ireland d
+ iffer\nStatus: Official\nSource: https://www.gov.uk/bank-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:09a358a141fa7b0d6395b2f140@ckba-holidays
+DTSTAMP:20261201T070000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:[AU] Boxing Day / Proclamation Day (Additional Public Holiday) (Reg
+ ional)
+DESCRIPTION:Scope: ACT\, NSW\, Northern Territory\, Queensland\, South Aust
+ ralia\, Tasmania\, Victoria\, Western Australia\nStatus: State/territory-s
+ pecific\; follow local law and substitutes\nSource: https://www.fairwork.g
+ ov.au/employment-conditions/public-holidays/2027-public-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f992c77fbadbcb3b88ce00@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:[UK] Boxing Day (Substitute)
+DESCRIPTION:Scope: England and Wales only\; Scotland and Northern Ireland d
+ iffer\nStatus: Official\nSource: https://www.gov.uk/bank-holidays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b45cbf90960fb7a47e4156@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:[PH] Rizal Day
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://pco.gov.ph/news_releases/pbbm-declares-2027-regular-and-spe
+ cial-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:56c57ad02638c5342e6ce9@ckba-holidays
+DTSTAMP:20261112T080000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:[PH] Last Day of the Year (Special Non-Working)
+DESCRIPTION:Scope: National or specified public holiday\nStatus: Official\n
+ Source: https://pco.gov.ph/news_releases/pbbm-declares-2027-regular-and-spe
+ cial-holidays/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
